@@ -1,6 +1,11 @@
-node_modules
-dist
+node_modules/
+server/node_modules/
+dist/
 .env
-server/node_modules
+.env.*
+!.env.example
 server/.env
-server/uploads/*
+server/.env.*
+!server/.env.example
+
+server/uploads/
